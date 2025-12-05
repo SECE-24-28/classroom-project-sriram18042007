@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Even Numbers Program</title>
+</head>
+<body>
+
+    <h2>Print Even Numbers (0 to 100)</h2>
+
+    <!-- Button -->
+    <button onclick="printEvenNumbers()">Show Even Numbers</button>
+
+    <script>
+        function printEvenNumbers() {
+            let result = "";
+
+            // loop from 0 to 100
+            for (let i = 0; i <= 100; i++) {
+                if (i % 2 === 0) {
+                    result += i + " ";
+                }
+            }
+
+            // show popup message
+            alert("Even Numbers from 0 to 100:\n" + result);
+        }
+    </script>
+
+</body>
+</html>

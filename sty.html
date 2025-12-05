@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background: #f0f4f8;
+    }
+
+    .box {
+      max-width: 400px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #888;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      font-size: 18px;
+      background: #1565c0;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0d47a1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>Enter Your Marks</h2>
+
+    <input type="number" id="m1" placeholder="Subject 1 Mark">
+    <input type="number" id="m2" placeholder="Subject 2 Mark">
+    <input type="number" id="m3" placeholder="Subject 3 Mark">
+
+    <button id="markBtn">Show Result</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
